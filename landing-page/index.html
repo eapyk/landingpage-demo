@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexBot AI — Intelligent Chatbots for Every Business</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Nex<span>Bot</span> AI</div>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+  </ul>
+  <button class="nav-cta" onclick="alert('Demo mode — book a call to get started!')">Get Started</button>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="badge">Now with GPT-4 &amp; Claude AI</div>
+    <h1>
+      Build AI Chatbots<br>
+      <span class="highlight" id="typed-text"></span>
+    </h1>
+    <p class="hero-sub">
+      Deploy intelligent, custom-trained chatbots that handle customer support,
+      lead generation, and sales — 24/7, across every channel.
+    </p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('pricing').scrollIntoView({behavior:'smooth'})">
+        Start Free Trial &rarr;
+      </button>
+      <button class="btn-secondary" onclick="alert('Demo video coming soon!')">
+        ▶ Watch Demo
+      </button>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">10K+</div>
+        <div class="stat-label">Businesses</div>
+      </div>
+      <div>
+        <div class="stat-num">98%</div>
+        <div class="stat-label">Satisfaction</div>
+      </div>
+      <div>
+        <div class="stat-num">2M+</div>
+        <div class="stat-label">Chats Handled</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="chat-box">
+      <div class="chat-header">
+        <div class="bot-avatar">🤖</div>
+        <div>
+          <div class="bot-name">NexBot Assistant</div>
+          <div class="bot-status">Always online</div>
+        </div>
+        <div class="online-dot"></div>
+      </div>
+      <div class="chat-body">
+        <div class="msg">
+          <div class="bubble bot">Hi! How can I help you today? 👋</div>
+        </div>
+        <div class="msg user">
+          <div class="bubble user">I need help with pricing</div>
+        </div>
+        <div class="msg">
+          <div class="bubble bot">Sure! We offer plans starting at just $49/mo. Want me to walk you through them?</div>
+        </div>
+        <div class="msg">
+          <div class="typing-indicator">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+      <div class="chat-input">
+        <input type="text" placeholder="Type a message..." readonly />
+        <button class="send-btn">&#10148;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOGOS BAR -->
+<div class="logos-bar">
+  <p>Trusted by teams at</p>
+  <div class="logos-track">
+    <span class="logo-item">Shopify</span>
+    <span class="logo-item">HubSpot</span>
+    <span class="logo-item">Stripe</span>
+    <span class="logo-item">Notion</span>
+    <span class="logo-item">Vercel</span>
+    <span class="logo-item">Linear</span>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-label">Features</div>
+  <h2 class="section-title">Everything you need to <span style="background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">automate support</span></h2>
+  <p class="section-sub">Powerful tools that help you build, deploy, and scale chatbots without writing a single line of code.</p>
+  <div class="features-grid">
+    <div class="feature-card fade-in">
+      <div class="feat-icon">🧠</div>
+      <h3>Custom AI Training</h3>
+      <p>Train your bot on your own docs, FAQs, and website — it learns your brand voice and product deeply.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feat-icon">⚡</div>
+      <h3>24/7 Availability</h3>
+      <p>Never miss a customer inquiry. Your AI works around the clock, even on holidays and weekends.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feat-icon">🌐</div>
+      <h3>Multi-Platform Deploy</h3>
+      <p>Launch on your website, WhatsApp, Instagram, Telegram, and Slack — all from one dashboard.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feat-icon">📊</div>
+      <h3>Analytics Dashboard</h3>
+      <p>Track conversations, satisfaction scores, resolution rates, and revenue impact in real time.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feat-icon">🔌</div>
+      <h3>Easy Integration</h3>
+      <p>One-click connect to Salesforce, HubSpot, Zendesk, Shopify, and 50+ other tools.</p>
+    </div>
+    <div class="feature-card fade-in">
+      <div class="feat-icon">🌍</div>
+      <h3>Multilingual Support</h3>
+      <p>Automatically detect and respond in 95+ languages. Go global without extra configuration.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="how-bg">
+  <div class="section-label">Process</div>
+  <h2 class="section-title">Live in <span style="background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">3 simple steps</span></h2>
+  <p class="section-sub">From signup to your first automated conversation in under 10 minutes.</p>
+  <div class="steps fade-in">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h3>Connect Your Data</h3>
+      <p>Upload your docs, paste your website URL, or sync your knowledge base. We do the rest.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h3>Customize Your Bot</h3>
+      <p>Set the personality, tone, and escalation rules. Make it look and sound exactly like your brand.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h3>Deploy Everywhere</h3>
+      <p>Paste one snippet or click connect — your bot goes live across all channels instantly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2 class="section-title">Simple, <span style="background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">transparent pricing</span></h2>
+  <p class="section-sub">No hidden fees. Cancel anytime. Start free and scale as you grow.</p>
+  <div class="pricing-grid">
+    <div class="price-card fade-in">
+      <div class="plan-name">Starter</div>
+      <div class="plan-price">$49<span>/mo</span></div>
+      <div class="plan-desc">Perfect for small businesses just getting started with AI.</div>
+      <hr class="divider" />
+      <ul class="feature-list">
+        <li>1 AI Chatbot</li>
+        <li>5,000 messages/month</li>
+        <li>Website widget</li>
+        <li>Email support</li>
+        <li>Basic analytics</li>
+      </ul>
+      <button class="plan-btn outline" onclick="alert('Demo — contact sales to sign up!')">Get Started</button>
+    </div>
+    <div class="price-card popular fade-in">
+      <div class="popular-badge">Most Popular</div>
+      <div class="plan-name">Pro</div>
+      <div class="plan-price">$149<span>/mo</span></div>
+      <div class="plan-desc">For growing teams that need more power and integrations.</div>
+      <hr class="divider" />
+      <ul class="feature-list">
+        <li>5 AI Chatbots</li>
+        <li>50,000 messages/month</li>
+        <li>All platforms + WhatsApp</li>
+        <li>Priority support</li>
+        <li>Advanced analytics</li>
+        <li>CRM integrations</li>
+      </ul>
+      <button class="plan-btn filled" onclick="alert('Demo — contact sales to sign up!')">Start Free Trial</button>
+    </div>
+    <div class="price-card fade-in">
+      <div class="plan-name">Enterprise</div>
+      <div class="plan-price" style="font-size:2rem">Custom</div>
+      <div class="plan-desc">For large orgs that need custom SLAs, security, and scale.</div>
+      <hr class="divider" />
+      <ul class="feature-list">
+        <li>Unlimited bots</li>
+        <li>Unlimited messages</li>
+        <li>Dedicated infrastructure</li>
+        <li>24/7 phone support</li>
+        <li>Custom AI training</li>
+        <li>SSO &amp; SAML</li>
+      </ul>
+      <button class="plan-btn outline" onclick="alert('Demo — contact sales!')">Contact Sales</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testi-bg">
+  <div class="section-label">Testimonials</div>
+  <h2 class="section-title">Loved by <span style="background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">thousands of teams</span></h2>
+  <p class="section-sub">Don't take our word for it — here's what our customers say.</p>
+  <div class="testi-grid">
+    <div class="testi-card fade-in">
+      <div class="stars">★★★★★</div>
+      <p class="quote">"NexBot reduced our support tickets by 70% in the first month. The setup was incredibly smooth and our team was amazed."</p>
+      <div class="testi-author">
+        <div class="avatar">SR</div>
+        <div>
+          <div class="author-name">Sarah Reynolds</div>
+          <div class="author-role">Head of CX, TechFlow Inc.</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars">★★★★★</div>
+      <p class="quote">"We deployed on WhatsApp and our website in 15 minutes. The bot handles 90% of inquiries without any human intervention."</p>
+      <div class="testi-author">
+        <div class="avatar">MK</div>
+        <div>
+          <div class="author-name">Marcus Kline</div>
+          <div class="author-role">CEO, ShopBase</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card fade-in">
+      <div class="stars">★★★★★</div>
+      <p class="quote">"The analytics dashboard alone is worth the price. We can finally see exactly where customers are dropping off and fix it."</p>
+      <div class="testi-author">
+        <div class="avatar">AL</div>
+        <div>
+          <div class="author-name">Anika Lowe</div>
+          <div class="author-role">Product Manager, GrowthHive</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <h2>Ready to transform your customer experience?</h2>
+  <p>Join 10,000+ businesses using NexBot AI. No credit card required.</p>
+  <button class="btn-white" onclick="alert('Demo mode — book a call with our team!')">Start Your Free Trial Today</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">Nex<span>Bot</span> AI</div>
+      <p>Intelligent chatbots that grow your business, built for the modern era.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Product</h4>
+      <ul>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Integrations</a></li>
+        <li><a href="#">Changelog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Docs</a></li>
+        <li><a href="#">API Reference</a></li>
+        <li><a href="#">Status</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 NexBot AI. All rights reserved. &nbsp;|&nbsp;
+      <a href="#" style="color:var(--muted);text-decoration:none;">Privacy</a> &nbsp;|&nbsp;
+      <a href="#" style="color:var(--muted);text-decoration:none;">Terms</a>
+    </p>
+    <div class="social-links">
+      <a href="#" title="Twitter">𝕏</a>
+      <a href="#" title="LinkedIn">in</a>
+      <a href="#" title="GitHub">&#9679;</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
